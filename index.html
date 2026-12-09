@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="ru">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#171d1b"><meta name="description" content="Иллюстрированная отчётная книга стражи магического подземелья. Семь пределов, донесения и журнал перемещений."><title>Книга нижней стражи</title><link rel="stylesheet" href="style.css"><script defer src="reports.js"></script><script defer src="app.js"></script></head>
+<body>
+<header class="masthead"><a href="#cover" class="brand">КНИГА НИЖНЕЙ СТРАЖИ <span>Архив семи пределов</span></a><button id="contents-toggle" aria-expanded="false" aria-controls="contents">Оглавление</button></header>
+<main>
+<div class="book-caption"><span>ЛИЧНО ГОСПОДИНУ</span><span id="chapter-label">Титульный разворот</span><span>ЭКЗЕМПЛЯР I</span></div>
+<aside id="contents" hidden><div class="contents-heading"><h2>Оглавление</h2><button id="contents-close" aria-label="Закрыть оглавление">Закрыть</button></div><nav id="contents-list" aria-label="Развороты книги"></nav></aside>
+<div class="book-shell"><div class="book" id="book" aria-label="Открытая отчётная книга"></div></div>
+<footer class="reader"><button id="previous">Предыдущий</button><div class="reader-middle"><span id="pagination" aria-live="polite"></span><span class="keyboard-tip">Клавиши ← → · свайп для перелистывания</span></div><button id="next">Следующий</button></footer>
+<div class="bottom-line"><span>Составлено по журналам караула и донесениям наблюдателей</span><button id="print">Печатать книгу</button></div>
+<div id="print-book"></div>
+<noscript><p>Для перелистывания книги включите JavaScript в браузере.</p></noscript>
+</main>
+</body></html>
